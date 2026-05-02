@@ -21,9 +21,6 @@ Big Query - didn't have the premium version to go ahead so had to use Looker Stu
 **Dashboard**
 View live dashboard — Looker Studio link - https://lookerstudio.google.com/reporting/1177996f-7793-448d-a588-1205666796c9
 
-Video walkthrough
-Watch the video - https://drive.google.com/file/d/1TCmCNTjqo1rciFJBjnksw7YZ4UTD1qji/view?usp=drive_link
-
 Data sources
 FilePlatformRows01_facebook_ads.csvFacebook Ads11002_google_ads.csvGoogle Ads11003_tiktok_ads.csvTikTok Ads110unified_ads.csvAll platforms combined330
 
