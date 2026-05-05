@@ -28,6 +28,8 @@ What was built
 1. Unified dataset
 The three platform exports were standardized and merged into a single 12-column table with consistent naming, calculated metrics, and a platform identifier column.
 
+https://docs.google.com/spreadsheets/d/1LFBeuOKYivhDL17P-tQovafNp3e6PEwMI6XTvNk_Lek/edit?usp=sharing
+
 Key transformations:
 Renamed platform-specific column names to a common schema (ad_set_name → ad_group_name, cost → spend etc.)
 Added platform column to identify data source per row
